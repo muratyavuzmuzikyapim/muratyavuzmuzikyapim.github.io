@@ -20,6 +20,8 @@
   <link rel="me" href="https://musicbrainz.org/artist/1e15eec5-7fdb-49a9-8101-9a5ce70e359f">
   <link rel="me" href="https://open.spotify.com/artist/6QStD6B80eRyemcIqsrRxi">
   <link rel="me" href="https://music.apple.com/artist/6820565526">
+  <link rel="me" href="https://music.amazon.com/artists/B0HMFN99TS/murat-yavuz-m%C3%BCzik-yap%C4%B1m">
+  <link rel="me" href="https://tidal.com/artist/murat-yavuz-m%C3%BCzik-yap%C4%B1m/87989008">
   <link rel="me" href="https://www.youtube.com/@muratyavuzmuzikyapim">
   <link rel="me" href="https://www.instagram.com/muratyavuzmuzikyapim/">
   <link rel="me" href="https://github.com/muratyavuzmuzikyapim">
@@ -168,6 +170,8 @@
           "https://musicbrainz.org/artist/1e15eec5-7fdb-49a9-8101-9a5ce70e359f",
           "https://open.spotify.com/artist/6QStD6B80eRyemcIqsrRxi",
           "https://music.apple.com/artist/6820565526",
+          "https://music.amazon.com/artists/B0HMFN99TS/murat-yavuz-m%C3%BCzik-yap%C4%B1m",
+          "https://tidal.com/artist/murat-yavuz-m%C3%BCzik-yap%C4%B1m/87989008",
           "https://www.youtube.com/channel/UC1UepB57jQ39-4MX82APMdQ",
           "https://www.youtube.com/@muratyavuzmuzikyapim",
           "https://www.instagram.com/muratyavuzmuzikyapim/",
@@ -181,12 +185,12 @@
   <style>
     :root {
       --bg: rgb(0, 0, 254);
-      --surface: #11131a;
-      --surface-alt: #181b24;
-      --border: #262a36;
-      --text: #f3f4f6;
-      --muted: #9ca3af;
-      --subtle: #d1d5db;
+      --surface: #fef9c3;
+      --surface-alt: #fffbeb;
+      --border: #e5d583;
+      --text: #111827;
+      --muted: #4b5563;
+      --subtle: #1f2937;
     }
 
     * {
@@ -208,10 +212,10 @@
       max-width: 760px;
       margin: 0 auto;
       background: var(--surface);
-      border: 1px solid rgba(255, 255, 255, 0.14);
+      border: 1px solid rgba(255, 255, 255, 0.35);
       border-radius: 20px;
       padding: 44px 40px;
-      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
     }
 
     header {
@@ -228,7 +232,7 @@
       object-fit: cover;
       border: 2px solid var(--border);
       margin-bottom: 20px;
-      background-color: #1f222b;
+      background-color: #fef08a;
     }
 
     h1 {
@@ -236,6 +240,7 @@
       font-weight: 700;
       letter-spacing: -0.02em;
       margin-bottom: 6px;
+      color: var(--text);
     }
 
     .aka {
@@ -298,7 +303,7 @@
     }
 
     .fact-item {
-      background: rgba(255, 255, 255, 0.02);
+      background: var(--surface-alt);
       border: 1px solid var(--border);
       border-radius: 12px;
       padding: 12px 16px;
@@ -329,7 +334,7 @@
       text-align: center;
       text-decoration: none;
       color: var(--text);
-      background: rgba(255, 255, 255, 0.03);
+      background: var(--surface-alt);
       border: 1px solid var(--border);
       padding: 13px 16px;
       border-radius: 12px;
@@ -339,8 +344,8 @@
     }
 
     .links a:hover {
-      background: rgba(255, 255, 255, 0.08);
-      border-color: #4b5563;
+      background: #ffffff;
+      border-color: #ca8a04;
       transform: translateY(-1px);
     }
 
@@ -353,24 +358,25 @@
     .authority-links a {
       text-decoration: none;
       color: var(--subtle);
-      background: rgba(255, 255, 255, 0.03);
+      background: var(--surface-alt);
       border: 1px solid var(--border);
       padding: 8px 14px;
       border-radius: 999px;
       font-size: 0.84rem;
-      transition: color 0.2s ease, border-color 0.2s ease;
+      transition: color 0.2s ease, border-color 0.2s ease, background 0.2s ease;
     }
 
     .authority-links a:hover {
       color: var(--text);
-      border-color: #4b5563;
+      background: #ffffff;
+      border-color: #ca8a04;
     }
 
     footer {
       text-align: center;
       margin-top: 24px;
       font-size: 0.82rem;
-      color: rgba(255, 255, 255, 0.85);
+      color: rgba(255, 255, 255, 0.9);
     }
 
     @media (max-width: 600px) {
@@ -466,7 +472,9 @@
         <nav class="links" aria-label="Official music platforms">
           <a href="https://open.spotify.com/artist/6QStD6B80eRyemcIqsrRxi" rel="me noopener noreferrer" target="_blank">Spotify</a>
           <a href="https://music.apple.com/artist/6820565526" rel="me noopener noreferrer" target="_blank">Apple Music</a>
-          <a href="https://www.youtube.com/@muratyavuzmuzikyapim" rel="me noopener noreferrer" target="_blank">YouTube</a>
+          <a href="https://music.amazon.com/artists/B0HMFN99TS/murat-yavuz-m%C3%BCzik-yap%C4%B1m" rel="me noopener noreferrer" target="_blank">Amazon Music</a>
+          <a href="https://tidal.com/artist/murat-yavuz-m%C3%BCzik-yap%C4%B1m/87989008" rel="me noopener noreferrer" target="_blank">Tidal</a>
+          <a href="https://www.youtube.com/@muratyavuzmuzikyapim" rel="me noopener noreferrer" target="_blank">YouTube Music</a>
           <a href="https://www.instagram.com/muratyavuzmuzikyapim/" rel="me noopener noreferrer" target="_blank">Instagram</a>
         </nav>
       </section>
